@@ -13,3 +13,5 @@ while True:
         print("Your password is : ",pass_length())
     elif choice==2:
         print("Thank you for using the password generator.")
+    else:
+        print("Invalid choice selected")
